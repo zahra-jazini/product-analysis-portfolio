@@ -22,8 +22,8 @@ every project.
 | Cloud | VERIFY: managed service |
 | Edge | VERIFY: edge computing component |
 
-This analysis focuses on: [CE / whichever is best documented]. Features available
-only in paid editions are tagged "PE" in the feature map. [VERIFY via E-08]
+This analysis focuses on: Features available
+only in paid editions are tagged "PE" in the feature map. 
 
 ## 3. Stakeholders [I]
 
