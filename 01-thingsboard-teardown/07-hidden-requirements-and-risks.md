@@ -17,8 +17,17 @@ not claims about what the product does. Each can be wrong.
 | HR-10 | Safe rollout of device firmware updates (staged, rollback) | A failed update can brick many devices | Mass outage | F-11 |
 | HR-11 | Backup/restore and high availability of the platform | Monitoring that is down is blind | Missed critical events | NFR-03 |
 | HR-12 | Notification delivery failure handling | Email/SMS can fail | Critical alarm never seen | UC-02 |
+## Lesson from industrial practice (HR-03)
 
-## Top 3 risks I would raise first (write your own justification)
-1. [Pick from above and explain in 2–3 sentences]
-2.
-3.
+In an industrial condition-monitoring project I worked on, the initial assumption
+was a continuous internet connection. In practice, connectivity at the plant was
+unstable, causing data loss and delayed alarms. This was a hidden requirement that
+nobody stated at the start. The resulting requirements were:
+
+- Local buffering/queueing of data at the gateway
+- Automatic resend after reconnection
+- Connection status visible on the dashboard
+- Priority delivery of critical alarms
+- Network disconnect/reconnect scenarios added to acceptance criteria and tests
+
+I used this experience to check how ThingsBoard-style platforms handle
