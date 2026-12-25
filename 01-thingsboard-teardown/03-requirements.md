@@ -47,7 +47,7 @@ Target: 15–20 FRs total. Delete any row you cannot back with evidence.
 | NFR-06 | Portability | The system shall be deployable on [list: Docker, Linux, cloud...]. | – | E-xx | VERIFY |
 | NFR-07 | Maintainability | The system shall allow rule chains to be changed without restarting the platform. | – | E-xx | VERIFY |
 | NFR-08 | Usability | The system shall let a non-programmer build a basic dashboard without code. | – | E-xx | Inferred |
-
+| NFR-09 | Reliability | If the connection to the platform is lost, then the gateway shall buffer data locally and send it after reconnection, preserving timestamps. | Data loss = 0 for outages up to [TBD] | E-13 | Inferred (confirm in gateway docs) |
 Cover at least 5 of the 8 ISO 25010 characteristics.
 
 ## Business Rules
